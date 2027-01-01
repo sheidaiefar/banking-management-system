@@ -1,59 +1,145 @@
-# BankingFrontend
+# Banking Management System
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
+A full-stack banking management application built with **Angular, Java, Spring Boot, and PostgreSQL**. The project aims to provide a structured and scalable solution for managing banking operations through a modern web interface and RESTful APIs.
 
-## Development server
+## 🚀 Technologies
 
-To start a local development server, run:
+### Frontend
+- Angular
+- TypeScript
+- HTML5 & CSS3
+- RxJS
+- Angular Material / PrimeNG (if used)
+
+### Backend
+- Java 21
+- Spring Boot
+- Spring Web
+- Spring Data JPA
+- Hibernate
+- Maven
+
+### Database
+- PostgreSQL
+
+### Development Tools
+- Visual Studio Code
+- IntelliJ IDEA (if used)
+- Git & GitHub
+- Postman / Swagger (if used)
+
+## 📁 Project Structure
+
+```text
+banking-management-system/
+│
+├── frontend/          # Angular application
+│
+├── backend/           # Spring Boot application
+│
+├── docs/              # Project documentation
+│
+├── .gitignore
+└── README.md
+```
+
+## ✨ Features
+
+The application is being developed with the following goals:
+
+- Customer management
+- Bank account management
+- Banking transaction management
+- Account balance tracking
+- RESTful API integration
+- Persistent data storage using PostgreSQL
+
+*Features will be updated as development progresses.*
+
+## ⚙️ Prerequisites
+
+Make sure you have installed:
+
+- Node.js and npm
+- Angular CLI
+- Java Development Kit (JDK) 21
+- Maven
+- PostgreSQL
+- Git
+
+## 🛠️ Getting Started
+
+### 1. Clone the repository
 
 ```bash
+git clone https://github.com/sheidaiefar/banking-management-system.git
+
+cd banking-management-system
+```
+
+### 2. Run the Backend
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+```
+
+Configure your PostgreSQL database connection in `application.yml` or `application.properties`.
+
+Then run:
+
+```bash
+mvn spring-boot:run
+```
+
+The backend will be available at:
+
+```text
+http://localhost:8080
+```
+
+### 3. Run the Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+The frontend will be available at:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🗄️ Database Configuration
 
-```bash
-ng generate --help
-```
+The backend uses PostgreSQL as its relational database.
 
-## Building
+Configure your local database credentials using environment variables or a local configuration file. Do not commit passwords or sensitive credentials to GitHub.
 
-To build the project run:
+## 🧪 Testing
 
-```bash
-ng build
-```
+Testing will cover frontend components, backend services, and API endpoints as the project evolves.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## 📌 Project Status
 
-## Running unit tests
+<text> </text>
+Currently under development.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+New features, improvements, and documentation will be added throughout the development process.
 
-```bash
-ng test
-```
+## 👩‍💻 Author
 
-## Running end-to-end tests
+**Malihe Sheidaiefar**
 
-For end-to-end (e2e) testing, run:
+Senior Angular Frontend Developer | Aspiring Full-Stack Developer (Angular & Java)
 
-```bash
-ng e2e
-```
+- GitHub: [@sheidaiefar](https://github.com/sheidaiefar)
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+*This project is developed for learning, practical implementation, and demonstrating full-stack software development skills.*
