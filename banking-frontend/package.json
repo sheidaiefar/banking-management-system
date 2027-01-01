@@ -18,9 +18,13 @@
     "@angular/platform-browser": "^22.3.0",
     "@angular/router": "^22.3.0",
     "@primeuix/themes": "^3.1.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "bootstrap": "^5.3.9",
+    "postcss": "^8.5.35",
     "primeicons": "^8.1.0",
     "primeng": "^22.1.7",
     "rxjs": "~7.8.0",
+    "tailwindcss": "^4.3.5",
     "tslib": "^2.3.0"
   },
   "devDependencies": {
