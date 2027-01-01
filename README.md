@@ -9,7 +9,7 @@ A full-stack banking management application built with **Angular, Java, Spring B
 - TypeScript
 - HTML5 & CSS3
 - RxJS
-- Angular Material / PrimeNG (if used)
+- PrimeNG 
 
 ### Backend
 - Java 21
@@ -24,9 +24,9 @@ A full-stack banking management application built with **Angular, Java, Spring B
 
 ### Development Tools
 - Visual Studio Code
-- IntelliJ IDEA (if used)
+- IntelliJ IDEA 
 - Git & GitHub
-- Postman / Swagger (if used)
+- Postman / Swagger 
 
 ## 📁 Project Structure
 
